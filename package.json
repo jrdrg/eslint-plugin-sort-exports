@@ -3,6 +3,7 @@
   "version": "0.9.1",
   "description": "Sort ES6 exports",
   "main": "lib/index.js",
+  "types": "lib/index.d.ts",
   "author": "jrdrg",
   "license": "MIT",
   "scripts": {
